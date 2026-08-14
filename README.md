@@ -1,5 +1,7 @@
 # dsh-tool-hackernews
 
+English | [中文](README.zh.md)
+
 Hacker News tool suite for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) agents: `hn_top_stories`, `hn_search`, and `hn_item`. Built on the free [Algolia HN search API](https://hn.algolia.com/api) — **no API key required**.
 
 ## Tools
