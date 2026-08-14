@@ -1,0 +1,15 @@
+# dsh-tool-hackernews bundle patch layer.
+# Top-level patch array: rows are identified by stable `id`; later layers
+# override earlier ones by id, and the target row's `config` is replaced
+# wholesale (not deep-merged).
+- insert:
+    - id: tool-hackernews
+      name: dsh-tool-hackernews
+      config:
+        registerTopStories: true
+        registerSearch: true
+        registerItem: true
+        topStoriesLimit: 10
+        searchLimit: 8
+        maxComments: 20
+        fetchTimeoutMs: 15000
