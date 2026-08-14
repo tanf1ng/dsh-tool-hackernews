@@ -14,10 +14,10 @@ All three tools are **read-only and concurrency-safe**, so DSH may schedule sibl
 
 ## Install
 
-DSH plugins install into a profile via `dsh plugin` (pnpm under the hood). From a GitHub checkout of this repo:
+DSH plugins install into a profile via `dsh plugin` (pnpm under the hood). From this GitHub repository:
 
 ```bash
-dsh plugin --profile <name> add "github:<your-org>/dsh-tool-hackernews"
+dsh plugin --profile <name> add "github:tanf1ng/dsh-tool-hackernews"
 ```
 
 Or from a local checkout with pnpm:
